@@ -37,7 +37,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSupabaseModal }) => {
           ? 'rgba(10, 8, 6, 0.92)'
           : 'linear-gradient(180deg, rgba(10, 8, 6, 0.85) 0%, rgba(10, 8, 6, 0) 100%)',
         backdropFilter: isScrolled ? 'blur(16px)' : 'none',
-        borderBottom: isScrolled ? '1px solid rgba(245, 158, 11, 0.2)' : '1px solid transparent',
+        borderBottom: isScrolled ? '1px solid rgba(255, 255, 255, 0.15)' : '1px solid transparent',
         boxShadow: isScrolled ? '0 10px 30px rgba(0, 0, 0, 0.6)' : 'none',
       }}
     >
@@ -49,11 +49,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSupabaseModal }) => {
               width: '44px',
               height: '44px',
               borderRadius: '12px',
-              background: 'linear-gradient(135deg, #f59e0b 0%, #b45309 100%)',
+              background: 'linear-gradient(135deg, #ffffff 0%, #dcd6cd 100%)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              boxShadow: '0 0 20px rgba(245, 158, 11, 0.4)',
+              boxShadow: '0 0 20px rgba(255, 255, 255, 0.25)',
               color: '#0c0a09',
             }}
           >
@@ -72,7 +72,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSupabaseModal }) => {
                 gap: '6px',
               }}
             >
-              EMBER <span style={{ color: 'var(--accent-amber)' }}>&</span> BEAN
+              EMBER <span style={{ color: '#f5efe6' }}>&</span> BEAN
             </div>
             <div
               style={{
@@ -122,9 +122,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSupabaseModal }) => {
               gap: '6px',
               padding: '6px 12px',
               borderRadius: 'var(--radius-full)',
-              background: isSupabaseReady ? 'rgba(16, 185, 129, 0.12)' : 'rgba(245, 158, 11, 0.12)',
-              border: `1px solid ${isSupabaseReady ? 'rgba(16, 185, 129, 0.4)' : 'rgba(245, 158, 11, 0.4)'}`,
-              color: isSupabaseReady ? '#34d399' : 'var(--accent-amber-light)',
+              background: isSupabaseReady ? 'rgba(16, 185, 129, 0.12)' : 'rgba(255, 255, 255, 0.08)',
+              border: `1px solid ${isSupabaseReady ? 'rgba(16, 185, 129, 0.4)' : 'rgba(255, 255, 255, 0.25)'}`,
+              color: isSupabaseReady ? '#34d399' : '#fdfbf7',
               fontSize: '0.75rem',
               fontWeight: 600,
               cursor: 'pointer',
@@ -145,9 +145,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSupabaseModal }) => {
                 gap: '6px',
                 padding: '6px 12px',
                 borderRadius: 'var(--radius-full)',
-                background: 'rgba(245, 158, 11, 0.2)',
-                border: '1px solid var(--accent-amber)',
-                color: 'var(--accent-amber-light)',
+                background: 'rgba(255, 255, 255, 0.12)',
+                border: '1px solid rgba(255, 255, 255, 0.4)',
+                color: '#ffffff',
                 fontSize: '0.78rem',
                 fontWeight: 600,
                 cursor: 'pointer',
@@ -169,11 +169,11 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSupabaseModal }) => {
               gap: '8px',
               padding: '10px 18px',
               borderRadius: 'var(--radius-full)',
-              background: 'linear-gradient(135deg, #f59e0b 0%, #d97706 100%)',
+              background: 'linear-gradient(135deg, #ffffff 0%, #ece5db 100%)',
               color: '#0a0806',
               fontWeight: 700,
               fontSize: '0.9rem',
-              boxShadow: '0 4px 14px rgba(245, 158, 11, 0.35)',
+              boxShadow: '0 4px 14px rgba(255, 255, 255, 0.2)',
               transition: 'var(--transition-smooth)',
             }}
           >
@@ -183,7 +183,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenSupabaseModal }) => {
               <span
                 style={{
                   background: '#0a0806',
-                  color: '#fbbf24',
+                  color: '#ffffff',
                   fontSize: '0.75rem',
                   fontWeight: 800,
                   width: '20px',

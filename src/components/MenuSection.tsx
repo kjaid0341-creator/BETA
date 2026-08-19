@@ -171,9 +171,9 @@ export const MenuSection: React.FC = () => {
                   fontSize: '0.78rem',
                   fontWeight: 600,
                   transition: 'var(--transition-fast)',
-                  background: selectedRoast === roast ? 'var(--accent-amber)' : 'rgba(255, 255, 255, 0.05)',
+                  background: selectedRoast === roast ? '#ffffff' : 'rgba(255, 255, 255, 0.05)',
                   color: selectedRoast === roast ? '#0c0a09' : 'var(--text-secondary)',
-                  border: `1px solid ${selectedRoast === roast ? 'var(--accent-amber)' : 'var(--border-subtle)'}`,
+                  border: `1px solid ${selectedRoast === roast ? '#ffffff' : 'var(--border-subtle)'}`,
                 }}
               >
                 {roast === 'all' ? 'All Roasts' : roast}
@@ -203,9 +203,9 @@ export const MenuSection: React.FC = () => {
                 borderRadius: 'var(--radius-full)',
                 fontSize: '0.78rem',
                 fontWeight: 600,
-                background: onlySeasonal ? 'rgba(239, 68, 68, 0.2)' : 'rgba(255, 255, 255, 0.05)',
-                color: onlySeasonal ? '#f87171' : 'var(--text-secondary)',
-                border: `1px solid ${onlySeasonal ? '#ef4444' : 'var(--border-subtle)'}`,
+                background: onlySeasonal ? 'rgba(255, 255, 255, 0.15)' : 'rgba(255, 255, 255, 0.05)',
+                color: onlySeasonal ? '#ffffff' : 'var(--text-secondary)',
+                border: `1px solid ${onlySeasonal ? 'rgba(255,255,255,0.4)' : 'var(--border-subtle)'}`,
               }}
             >
               ✨ Seasonal
@@ -236,10 +236,10 @@ export const MenuSection: React.FC = () => {
               alignItems: 'center',
               gap: '8px',
               transition: 'var(--transition-smooth)',
-              background: selectedCategory === 'all' ? 'linear-gradient(135deg, #f59e0b 0%, #d97706 100%)' : 'rgba(255, 255, 255, 0.05)',
+              background: selectedCategory === 'all' ? 'linear-gradient(135deg, #ffffff 0%, #ece5db 100%)' : 'rgba(255, 255, 255, 0.05)',
               color: selectedCategory === 'all' ? '#0c0a09' : 'var(--text-primary)',
               border: selectedCategory === 'all' ? 'none' : '1px solid var(--border-subtle)',
-              boxShadow: selectedCategory === 'all' ? '0 4px 14px rgba(245, 158, 11, 0.35)' : 'none',
+              boxShadow: selectedCategory === 'all' ? '0 4px 14px rgba(255, 255, 255, 0.2)' : 'none',
             }}
           >
             <span>All Offerings</span>
@@ -273,10 +273,10 @@ export const MenuSection: React.FC = () => {
                   alignItems: 'center',
                   gap: '8px',
                   transition: 'var(--transition-smooth)',
-                  background: isSelected ? 'linear-gradient(135deg, #f59e0b 0%, #d97706 100%)' : 'rgba(255, 255, 255, 0.05)',
+                  background: isSelected ? 'linear-gradient(135deg, #ffffff 0%, #ece5db 100%)' : 'rgba(255, 255, 255, 0.05)',
                   color: isSelected ? '#0c0a09' : 'var(--text-primary)',
                   border: isSelected ? 'none' : '1px solid var(--border-subtle)',
-                  boxShadow: isSelected ? '0 4px 14px rgba(245, 158, 11, 0.35)' : 'none',
+                  boxShadow: isSelected ? '0 4px 14px rgba(255, 255, 255, 0.2)' : 'none',
                 }}
               >
                 <span>{cat.name}</span>

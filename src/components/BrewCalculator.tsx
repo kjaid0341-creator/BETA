@@ -110,9 +110,9 @@ export const BrewCalculator: React.FC = () => {
                       padding: '16px',
                       borderRadius: '16px',
                       textAlign: 'left',
-                      background: isSelected ? 'rgba(245, 158, 11, 0.18)' : 'rgba(255, 255, 255, 0.03)',
-                      border: `1.5px solid ${isSelected ? 'var(--accent-amber)' : 'var(--border-subtle)'}`,
-                      color: isSelected ? 'var(--accent-amber-light)' : 'var(--text-secondary)',
+                      background: isSelected ? 'rgba(255, 255, 255, 0.15)' : 'rgba(255, 255, 255, 0.03)',
+                      border: `1.5px solid ${isSelected ? '#ffffff' : 'var(--border-subtle)'}`,
+                      color: isSelected ? '#ffffff' : 'var(--text-secondary)',
                       transition: 'var(--transition-fast)',
                     }}
                   >
@@ -129,9 +129,9 @@ export const BrewCalculator: React.FC = () => {
             <div style={{ marginBottom: '32px' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px' }}>
                 <span style={{ fontSize: '0.9rem', fontWeight: 700, color: '#fff', display: 'flex', alignItems: 'center', gap: '6px' }}>
-                  <Scale size={16} color="var(--accent-amber)" /> Ground Coffee Dose
+                  <Scale size={16} color="#ffffff" /> Ground Coffee Dose
                 </span>
-                <span style={{ fontSize: '1.4rem', fontWeight: 800, color: 'var(--accent-amber-light)', fontFamily: 'var(--font-serif)' }}>
+                <span style={{ fontSize: '1.4rem', fontWeight: 800, color: '#ffffff', fontFamily: 'var(--font-serif)' }}>
                   {coffeeGrams}g
                 </span>
               </div>
@@ -144,7 +144,7 @@ export const BrewCalculator: React.FC = () => {
                 onChange={(e) => setCoffeeGrams(Number(e.target.value))}
                 style={{
                   width: '100%',
-                  accentColor: 'var(--accent-amber)',
+                  accentColor: '#ffffff',
                   cursor: 'pointer',
                   height: '8px',
                   borderRadius: '4px',
@@ -171,7 +171,7 @@ export const BrewCalculator: React.FC = () => {
                 <div style={{ fontSize: '0.7rem', color: 'var(--text-muted)', textTransform: 'uppercase', marginBottom: '4px' }}>
                   Water Volume
                 </div>
-                <div style={{ fontSize: '1.2rem', fontWeight: 800, color: 'var(--accent-amber-light)' }}>
+                <div style={{ fontSize: '1.2rem', fontWeight: 800, color: '#ffffff' }}>
                   {waterGrams} ml
                 </div>
               </div>
@@ -218,7 +218,7 @@ export const BrewCalculator: React.FC = () => {
             style={{
               padding: '32px',
               borderRadius: '24px',
-              background: 'linear-gradient(145deg, rgba(28, 20, 16, 0.95) 0%, rgba(14, 10, 8, 0.98) 100%)',
+              background: 'linear-gradient(145deg, rgba(28, 22, 18, 0.95) 0%, rgba(14, 11, 9, 0.98) 100%)',
               border: '1px solid var(--border-amber)',
             }}
           >
@@ -234,10 +234,10 @@ export const BrewCalculator: React.FC = () => {
                 background: 'rgba(0, 0, 0, 0.5)',
                 border: '1px solid var(--border-amber)',
                 marginBottom: '28px',
-                boxShadow: isTimerRunning ? '0 0 30px rgba(245, 158, 11, 0.25)' : 'none',
+                boxShadow: isTimerRunning ? '0 0 30px rgba(255, 255, 255, 0.2)' : 'none',
               }}
             >
-              <span style={{ fontSize: '0.78rem', letterSpacing: '0.12em', color: 'var(--accent-amber-light)', textTransform: 'uppercase', fontWeight: 700 }}>
+              <span style={{ fontSize: '0.78rem', letterSpacing: '0.12em', color: '#fdfbf7', textTransform: 'uppercase', fontWeight: 700 }}>
                 Brew Stopwatch
               </span>
               <div
@@ -288,16 +288,16 @@ export const BrewCalculator: React.FC = () => {
                     style={{
                       padding: '14px 16px',
                       borderRadius: '14px',
-                      background: isActive ? 'rgba(245, 158, 11, 0.15)' : 'rgba(255, 255, 255, 0.03)',
-                      border: `1px solid ${isActive ? 'var(--accent-amber)' : 'var(--border-subtle)'}`,
+                      background: isActive ? 'rgba(255, 255, 255, 0.12)' : 'rgba(255, 255, 255, 0.03)',
+                      border: `1px solid ${isActive ? '#ffffff' : 'var(--border-subtle)'}`,
                       transition: 'all 0.2s ease',
                     }}
                   >
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '4px' }}>
-                      <span style={{ fontWeight: 700, fontSize: '0.88rem', color: isActive ? 'var(--accent-amber-light)' : '#fff' }}>
+                      <span style={{ fontWeight: 700, fontSize: '0.88rem', color: isActive ? '#ffffff' : '#fff' }}>
                         {step.title}
                       </span>
-                      <span className="badge-tag" style={{ background: isActive ? 'var(--accent-amber)' : 'rgba(0,0,0,0.5)', color: isActive ? '#0c0a09' : 'inherit' }}>
+                      <span className="badge-tag" style={{ background: isActive ? '#ffffff' : 'rgba(0,0,0,0.5)', color: isActive ? '#0c0a09' : 'inherit' }}>
                         {step.time}
                       </span>
                     </div>

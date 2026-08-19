@@ -14,7 +14,7 @@ export const Hero: React.FC = () => {
         paddingTop: '120px',
         paddingBottom: '80px',
         overflow: 'hidden',
-        background: 'radial-gradient(ellipse at 50% 20%, rgba(245, 158, 11, 0.12) 0%, rgba(10, 8, 6, 0.98) 75%)',
+        background: 'radial-gradient(ellipse at 50% 20%, rgba(255, 255, 255, 0.05) 0%, rgba(10, 8, 6, 0.98) 75%)',
       }}
     >
       {/* Subtle Background Glow Circles */}
@@ -25,7 +25,7 @@ export const Hero: React.FC = () => {
           left: '10%',
           width: '450px',
           height: '450px',
-          background: 'radial-gradient(circle, rgba(217, 119, 6, 0.15) 0%, rgba(0,0,0,0) 70%)',
+          background: 'radial-gradient(circle, rgba(255, 255, 255, 0.04) 0%, rgba(0,0,0,0) 70%)',
           filter: 'blur(60px)',
           pointerEvents: 'none',
         }}
@@ -37,7 +37,7 @@ export const Hero: React.FC = () => {
           right: '5%',
           width: '500px',
           height: '500px',
-          background: 'radial-gradient(circle, rgba(245, 158, 11, 0.1) 0%, rgba(0,0,0,0) 70%)',
+          background: 'radial-gradient(circle, rgba(245, 239, 230, 0.04) 0%, rgba(0,0,0,0) 70%)',
           filter: 'blur(70px)',
           pointerEvents: 'none',
         }}
@@ -62,9 +62,9 @@ export const Hero: React.FC = () => {
                 gap: '8px',
                 padding: '6px 14px',
                 borderRadius: 'var(--radius-full)',
-                background: 'rgba(245, 158, 11, 0.12)',
-                border: '1px solid rgba(245, 158, 11, 0.35)',
-                color: 'var(--accent-amber-light)',
+                background: 'rgba(255, 255, 255, 0.08)',
+                border: '1px solid rgba(255, 255, 255, 0.22)',
+                color: '#fdfbf7',
                 fontSize: '0.82rem',
                 fontWeight: 700,
                 letterSpacing: '0.08em',
@@ -72,7 +72,7 @@ export const Hero: React.FC = () => {
                 marginBottom: '20px',
               }}
             >
-              <Flame size={15} color="var(--accent-amber)" />
+              <Flame size={15} color="#ffffff" />
               <span>Small-Batch Cast-Iron Roastery & Espresso Bar</span>
             </div>
 
@@ -89,7 +89,7 @@ export const Hero: React.FC = () => {
               Where Fire Meets <br />
               <span
                 style={{
-                  background: 'linear-gradient(135deg, #fbbf24 0%, #d97706 70%, #b45309 100%)',
+                  background: 'linear-gradient(135deg, #ffffff 0%, #f5efe6 70%, #dcd6cd 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
                 }}
@@ -134,7 +134,7 @@ export const Hero: React.FC = () => {
               }}
             >
               <div>
-                <div style={{ fontSize: '1.6rem', fontWeight: 800, color: 'var(--accent-amber-light)', fontFamily: 'var(--font-serif)' }}>
+                <div style={{ fontSize: '1.6rem', fontWeight: 800, color: '#ffffff', fontFamily: 'var(--font-serif)' }}>
                   100%
                 </div>
                 <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
@@ -142,7 +142,7 @@ export const Hero: React.FC = () => {
                 </div>
               </div>
               <div>
-                <div style={{ fontSize: '1.6rem', fontWeight: 800, color: 'var(--accent-amber-light)', fontFamily: 'var(--font-serif)' }}>
+                <div style={{ fontSize: '1.6rem', fontWeight: 800, color: '#ffffff', fontFamily: 'var(--font-serif)' }}>
                   4.95 ★
                 </div>
                 <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
@@ -150,7 +150,7 @@ export const Hero: React.FC = () => {
                 </div>
               </div>
               <div>
-                <div style={{ fontSize: '1.6rem', fontWeight: 800, color: 'var(--accent-amber-light)', fontFamily: 'var(--font-serif)' }}>
+                <div style={{ fontSize: '1.6rem', fontWeight: 800, color: '#ffffff', fontFamily: 'var(--font-serif)' }}>
                   48 Hrs
                 </div>
                 <div style={{ fontSize: '0.78rem', color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
@@ -168,8 +168,8 @@ export const Hero: React.FC = () => {
                 position: 'relative',
                 borderRadius: '28px',
                 padding: '16px',
-                background: 'linear-gradient(145deg, rgba(30, 23, 19, 0.85) 0%, rgba(16, 12, 10, 0.95) 100%)',
-                border: '1px solid rgba(245, 158, 11, 0.3)',
+                background: 'linear-gradient(145deg, rgba(28, 22, 18, 0.85) 0%, rgba(14, 11, 9, 0.95) 100%)',
+                border: '1px solid rgba(255, 255, 255, 0.2)',
                 boxShadow: '0 25px 60px rgba(0, 0, 0, 0.7), var(--glow-amber)',
                 maxWidth: '480px',
                 width: '100%',
@@ -215,7 +215,7 @@ export const Hero: React.FC = () => {
                     right: '20px',
                     background: 'rgba(18, 14, 11, 0.88)',
                     backdropFilter: 'blur(12px)',
-                    border: '1px solid rgba(245, 158, 11, 0.4)',
+                    border: '1px solid rgba(255, 255, 255, 0.25)',
                     borderRadius: '16px',
                     padding: '16px',
                     display: 'flex',
@@ -225,8 +225,8 @@ export const Hero: React.FC = () => {
                 >
                   <div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '3px' }}>
-                      <Sparkles size={14} color="var(--accent-amber)" />
-                      <span style={{ fontSize: '0.72rem', textTransform: 'uppercase', color: 'var(--accent-amber-light)', fontWeight: 700 }}>
+                      <Sparkles size={14} color="#ffffff" />
+                      <span style={{ fontSize: '0.72rem', textTransform: 'uppercase', color: '#fdfbf7', fontWeight: 700 }}>
                         Roast of the Day
                       </span>
                     </div>
@@ -238,7 +238,7 @@ export const Hero: React.FC = () => {
                   <a
                     href="#menu"
                     style={{
-                      background: 'var(--accent-amber)',
+                      background: '#ffffff',
                       color: '#0c0a09',
                       borderRadius: '50%',
                       width: '40px',
@@ -247,7 +247,7 @@ export const Hero: React.FC = () => {
                       alignItems: 'center',
                       justifyContent: 'center',
                       fontWeight: 700,
-                      boxShadow: '0 4px 12px rgba(245, 158, 11, 0.4)',
+                      boxShadow: '0 4px 12px rgba(255, 255, 255, 0.25)',
                     }}
                   >
                     →

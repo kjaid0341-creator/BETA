@@ -104,15 +104,15 @@ export const OrderTrackerModal: React.FC = () => {
         {/* Countdown Banner */}
         <div
           style={{
-            background: 'linear-gradient(135deg, rgba(245, 158, 11, 0.15) 0%, rgba(180, 83, 9, 0.25) 100%)',
-            border: '1px solid var(--border-amber)',
+            background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.08) 0%, rgba(240, 234, 225, 0.12) 100%)',
+            border: '1px solid rgba(255, 255, 255, 0.2)',
             borderRadius: '18px',
             padding: '20px',
             textAlign: 'center',
             marginBottom: '28px',
           }}
         >
-          <div style={{ fontSize: '0.78rem', textTransform: 'uppercase', letterSpacing: '0.1em', color: 'var(--accent-amber-light)', fontWeight: 700, marginBottom: '6px' }}>
+          <div style={{ fontSize: '0.78rem', textTransform: 'uppercase', letterSpacing: '0.1em', color: '#fdfbf7', fontWeight: 700, marginBottom: '6px' }}>
             Estimated Completion
           </div>
           <div style={{ fontSize: '2.5rem', fontWeight: 800, fontFamily: 'var(--font-serif)', color: '#fff', lineHeight: 1 }}>
@@ -138,13 +138,13 @@ export const OrderTrackerModal: React.FC = () => {
                     width: '36px',
                     height: '36px',
                     borderRadius: '50%',
-                    background: isCompleted || isCurrent ? 'var(--accent-amber)' : 'rgba(255, 255, 255, 0.08)',
+                    background: isCompleted || isCurrent ? '#ffffff' : 'rgba(255, 255, 255, 0.08)',
                     color: isCompleted || isCurrent ? '#0c0a09' : 'var(--text-muted)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
                     fontWeight: 800,
-                    boxShadow: isCurrent ? '0 0 16px rgba(245, 158, 11, 0.5)' : 'none',
+                    boxShadow: isCurrent ? '0 0 16px rgba(255, 255, 255, 0.35)' : 'none',
                     zIndex: 2,
                   }}
                 >
@@ -152,7 +152,7 @@ export const OrderTrackerModal: React.FC = () => {
                 </div>
 
                 <div style={{ flex: 1 }}>
-                  <div style={{ fontWeight: 700, fontSize: '0.95rem', color: isCurrent ? 'var(--accent-amber-light)' : '#fff' }}>
+                  <div style={{ fontWeight: 700, fontSize: '0.95rem', color: isCurrent ? '#ffffff' : '#fff' }}>
                     {step.title}
                   </div>
                   <div style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>{step.desc}</div>
@@ -188,7 +188,7 @@ export const OrderTrackerModal: React.FC = () => {
                   <span>
                     {item.quantity}x {item.product_name} <span style={{ color: 'var(--text-muted)' }}>({item.size})</span>
                   </span>
-                  <span style={{ fontWeight: 700, color: 'var(--accent-amber-light)' }}>${item.item_total.toFixed(2)}</span>
+                  <span style={{ fontWeight: 700, color: '#ffffff' }}>${item.item_total.toFixed(2)}</span>
                 </div>
               ))}
             </div>

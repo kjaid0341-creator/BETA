@@ -79,9 +79,9 @@ export const StorySection: React.FC = () => {
                   padding: '20px 24px',
                   textAlign: 'center',
                   minWidth: '200px',
-                  background: activeOrigin === idx ? 'rgba(245, 158, 11, 0.12)' : 'transparent',
-                  borderBottom: `3px solid ${activeOrigin === idx ? 'var(--accent-amber)' : 'transparent'}`,
-                  color: activeOrigin === idx ? 'var(--accent-amber-light)' : 'var(--text-secondary)',
+                  background: activeOrigin === idx ? 'rgba(255, 255, 255, 0.15)' : 'transparent',
+                  borderBottom: `3px solid ${activeOrigin === idx ? '#ffffff' : 'transparent'}`,
+                  color: activeOrigin === idx ? '#ffffff' : 'var(--text-secondary)',
                   fontWeight: 700,
                   fontSize: '0.95rem',
                   transition: 'var(--transition-fast)',
@@ -117,7 +117,7 @@ export const StorySection: React.FC = () => {
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px' }}>
                 <div style={{ padding: '12px', background: 'rgba(255,255,255,0.03)', borderRadius: '12px', border: '1px solid var(--border-subtle)' }}>
                   <div style={{ fontSize: '0.72rem', color: 'var(--text-muted)', textTransform: 'uppercase' }}>Elevation</div>
-                  <div style={{ fontWeight: 700, color: 'var(--accent-amber-light)' }}>{origins[activeOrigin].elevation}</div>
+                  <div style={{ fontWeight: 700, color: '#ffffff' }}>{origins[activeOrigin].elevation}</div>
                 </div>
                 <div style={{ padding: '12px', background: 'rgba(255,255,255,0.03)', borderRadius: '12px', border: '1px solid var(--border-subtle)' }}>
                   <div style={{ fontSize: '0.72rem', color: 'var(--text-muted)', textTransform: 'uppercase' }}>Varietal</div>

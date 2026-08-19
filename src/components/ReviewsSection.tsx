@@ -110,7 +110,7 @@ export const ReviewsSection: React.FC = () => {
                     <Star
                       key={i}
                       size={16}
-                      fill={i < rev.rating ? 'var(--accent-amber-light)' : 'none'}
+                      fill={i < rev.rating ? '#ffffff' : 'none'}
                       stroke={i < rev.rating ? 'none' : 'rgba(255,255,255,0.2)'}
                     />
                   ))}
@@ -135,7 +135,7 @@ export const ReviewsSection: React.FC = () => {
                   )}
                 </div>
                 {rev.favorite_item && (
-                  <div style={{ fontSize: '0.75rem', color: 'var(--accent-amber-light)', marginTop: '4px' }}>
+                  <div style={{ fontSize: '0.75rem', color: '#ffffff', marginTop: '4px' }}>
                     Favorite: {rev.favorite_item}
                   </div>
                 )}
@@ -193,7 +193,7 @@ export const ReviewsSection: React.FC = () => {
                       >
                         <Star
                           size={24}
-                          fill={s <= rating ? 'var(--accent-amber-light)' : 'none'}
+                          fill={s <= rating ? '#ffffff' : 'none'}
                           stroke={s <= rating ? 'none' : 'rgba(255,255,255,0.3)'}
                         />
                       </button>

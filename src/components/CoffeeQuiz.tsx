@@ -102,7 +102,7 @@ export const CoffeeQuiz: React.FC = () => {
                       flex: 1,
                       height: '4px',
                       borderRadius: '2px',
-                      background: i <= step ? 'var(--accent-amber)' : 'rgba(255,255,255,0.1)',
+                      background: i <= step ? '#ffffff' : 'rgba(255,255,255,0.1)',
                       transition: 'background 0.3s ease',
                     }}
                   />
@@ -123,7 +123,7 @@ export const CoffeeQuiz: React.FC = () => {
                       borderRadius: '16px',
                       textAlign: 'left',
                       background: 'rgba(255, 255, 255, 0.04)',
-                      border: '1px solid var(--border-amber)',
+                      border: '1px solid rgba(255, 255, 255, 0.15)',
                       color: '#fff',
                       transition: 'var(--transition-fast)',
                       display: 'flex',
@@ -131,23 +131,23 @@ export const CoffeeQuiz: React.FC = () => {
                       justifyContent: 'space-between',
                     }}
                     onMouseEnter={(e) => {
-                      e.currentTarget.style.background = 'rgba(245, 158, 11, 0.15)';
-                      e.currentTarget.style.borderColor = 'var(--accent-amber-light)';
+                      e.currentTarget.style.background = 'rgba(255, 255, 255, 0.12)';
+                      e.currentTarget.style.borderColor = '#ffffff';
                     }}
                     onMouseLeave={(e) => {
                       e.currentTarget.style.background = 'rgba(255, 255, 255, 0.04)';
-                      e.currentTarget.style.borderColor = 'var(--border-amber)';
+                      e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.15)';
                     }}
                   >
                     <div>
-                      <div style={{ fontWeight: 700, fontSize: '1.05rem', color: 'var(--accent-cream)' }}>
+                      <div style={{ fontWeight: 700, fontSize: '1.05rem', color: '#fcfbf9' }}>
                         {opt.label}
                       </div>
                       <div style={{ fontSize: '0.82rem', color: 'var(--text-muted)', marginTop: '4px' }}>
                         {opt.desc}
                       </div>
                     </div>
-                    <ArrowRight size={18} color="var(--accent-amber)" />
+                    <ArrowRight size={18} color="#ffffff" />
                   </button>
                 ))}
               </div>
@@ -156,7 +156,7 @@ export const CoffeeQuiz: React.FC = () => {
             /* Results Screen */
             recommendedProduct && (
               <div style={{ textAlign: 'center', animation: 'fadeIn 0.4s ease-out' }}>
-                <div style={{ fontSize: '0.85rem', color: 'var(--accent-amber-light)', fontWeight: 700, textTransform: 'uppercase', marginBottom: '8px' }}>
+                <div style={{ fontSize: '0.85rem', color: '#ffffff', fontWeight: 700, textTransform: 'uppercase', marginBottom: '8px' }}>
                   🎉 Your Perfect Roastery Match
                 </div>
 

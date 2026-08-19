@@ -63,7 +63,7 @@ export const ReservationSection: React.FC = () => {
         particleCount: 80,
         spread: 60,
         origin: { y: 0.7 },
-        colors: ['#f59e0b', '#fbbf24', '#ffffff'],
+        colors: ['#ffffff', '#fdfbf7', '#dcd6cd'],
       });
 
       setConfirmedReservation(res);
@@ -113,11 +113,11 @@ export const ReservationSection: React.FC = () => {
                     width: '36px',
                     height: '36px',
                     borderRadius: '10px',
-                    background: 'rgba(245, 158, 11, 0.15)',
+                    background: 'rgba(255, 255, 255, 0.08)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    color: 'var(--accent-amber-light)',
+                    color: '#ffffff',
                   }}
                 >
                   <Sparkles size={18} />
@@ -136,11 +136,11 @@ export const ReservationSection: React.FC = () => {
                     width: '36px',
                     height: '36px',
                     borderRadius: '10px',
-                    background: 'rgba(245, 158, 11, 0.15)',
+                    background: 'rgba(255, 255, 255, 0.08)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    color: 'var(--accent-amber-light)',
+                    color: '#ffffff',
                   }}
                 >
                   <MapPin size={18} />
@@ -204,7 +204,7 @@ export const ReservationSection: React.FC = () => {
                 >
                   <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '8px' }}>
                     <span style={{ color: 'var(--text-muted)' }}>Reservation Code:</span>
-                    <span style={{ fontWeight: 800, color: 'var(--accent-amber-light)' }}>{confirmedReservation.reservation_code}</span>
+                    <span style={{ fontWeight: 800, color: '#ffffff' }}>{confirmedReservation.reservation_code}</span>
                   </div>
                   <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '8px' }}>
                     <span style={{ color: 'var(--text-muted)' }}>Date & Time:</span>
@@ -327,9 +327,9 @@ export const ReservationSection: React.FC = () => {
                           borderRadius: 'var(--radius-sm)',
                           fontSize: '0.75rem',
                           fontWeight: 600,
-                          background: timeSlot === ts ? 'var(--accent-amber)' : 'rgba(255,255,255,0.04)',
+                          background: timeSlot === ts ? '#ffffff' : 'rgba(255,255,255,0.04)',
                           color: timeSlot === ts ? '#0c0a09' : 'var(--text-secondary)',
-                          border: `1px solid ${timeSlot === ts ? 'var(--accent-amber)' : 'var(--border-subtle)'}`,
+                          border: `1px solid ${timeSlot === ts ? '#ffffff' : 'var(--border-subtle)'}`,
                           transition: 'var(--transition-fast)',
                         }}
                       >
@@ -354,9 +354,9 @@ export const ReservationSection: React.FC = () => {
                           padding: '10px',
                           borderRadius: 'var(--radius-sm)',
                           textAlign: 'left',
-                          background: seatingArea === area.name ? 'rgba(245, 158, 11, 0.18)' : 'rgba(255,255,255,0.03)',
-                          border: `1.5px solid ${seatingArea === area.name ? 'var(--accent-amber)' : 'var(--border-subtle)'}`,
-                          color: seatingArea === area.name ? 'var(--accent-amber-light)' : 'var(--text-secondary)',
+                          background: seatingArea === area.name ? 'rgba(255, 255, 255, 0.15)' : 'rgba(255,255,255,0.03)',
+                          border: `1.5px solid ${seatingArea === area.name ? '#ffffff' : 'var(--border-subtle)'}`,
+                          color: seatingArea === area.name ? '#ffffff' : 'var(--text-secondary)',
                         }}
                       >
                         <div style={{ fontSize: '0.82rem', fontWeight: 700 }}>

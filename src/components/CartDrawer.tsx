@@ -321,14 +321,14 @@ export const CartDrawer: React.FC = () => {
                 style={{
                   padding: '16px',
                   borderRadius: '16px',
-                  background: 'rgba(245, 158, 11, 0.05)',
-                  border: '1px dashed rgba(245, 158, 11, 0.3)',
+                  background: 'rgba(255, 255, 255, 0.04)',
+                  border: '1px dashed rgba(255, 255, 255, 0.25)',
                   marginTop: '10px',
                 }}
               >
                 {couponCode ? (
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: 'var(--accent-amber-light)' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#ffffff' }}>
                       <CheckCircle2 size={16} />
                       <span style={{ fontSize: '0.88rem', fontWeight: 700 }}>
                         Code {couponCode} applied ({discountPercentage}% OFF)
@@ -364,7 +364,7 @@ export const CartDrawer: React.FC = () => {
                       style={{
                         padding: '8px 16px',
                         borderRadius: 'var(--radius-sm)',
-                        background: 'var(--accent-amber)',
+                        background: '#ffffff',
                         color: '#0c0a09',
                         fontWeight: 700,
                         fontSize: '0.82rem',

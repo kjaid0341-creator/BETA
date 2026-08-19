@@ -127,10 +127,10 @@ export const SupabaseConfigModal: React.FC<SupabaseConfigModalProps> = ({ isOpen
                   width: '8px',
                   height: '8px',
                   borderRadius: '50%',
-                  background: isConnected ? '#10b981' : '#f59e0b',
+                  background: isConnected ? '#10b981' : '#ffffff',
                 }}
               />
-              <span style={{ fontSize: '0.78rem', color: isConnected ? '#34d399' : 'var(--accent-amber-light)', fontWeight: 600 }}>
+              <span style={{ fontSize: '0.78rem', color: isConnected ? '#34d399' : '#fdfbf7', fontWeight: 600 }}>
                 {isConnected ? 'Connected to Live Supabase' : 'Offline / Demo Mode Active (with local persistence)'}
               </span>
             </div>
@@ -138,14 +138,14 @@ export const SupabaseConfigModal: React.FC<SupabaseConfigModalProps> = ({ isOpen
         </div>
 
         <p style={{ color: 'var(--text-secondary)', fontSize: '0.88rem', lineHeight: 1.6, marginBottom: '24px' }}>
-          This coffee shop app is fully architected for <strong>Supabase</strong> with real-time orders, reservations, reviews, and catalog tables. You can link your project by providing credentials below or editing <code style={{ color: 'var(--accent-amber-light)' }}>.env.local</code>.
+          This coffee shop app is fully architected for <strong>Supabase</strong> with real-time orders, reservations, reviews, and catalog tables. You can link your project by providing credentials below or editing <code style={{ color: '#ffffff' }}>.env.local</code>.
         </p>
 
         {/* Quick Credentials Form */}
         <form onSubmit={handleSaveCredentials} style={{ display: 'flex', flexDirection: 'column', gap: '14px', marginBottom: '24px' }}>
           <div>
             <label style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.8rem', color: 'var(--text-secondary)', marginBottom: '6px', fontWeight: 700 }}>
-              <Globe size={14} color="var(--accent-amber)" /> Supabase Project URL
+              <Globe size={14} color="#ffffff" /> Supabase Project URL
             </label>
             <input
               type="text"
@@ -158,7 +158,7 @@ export const SupabaseConfigModal: React.FC<SupabaseConfigModalProps> = ({ isOpen
 
           <div>
             <label style={{ display: 'flex', alignItems: 'center', gap: '6px', fontSize: '0.8rem', color: 'var(--text-secondary)', marginBottom: '6px', fontWeight: 700 }}>
-              <Key size={14} color="var(--accent-amber)" /> Supabase Anon / Public API Key
+              <Key size={14} color="#ffffff" /> Supabase Anon / Public API Key
             </label>
             <input
               type="password"
@@ -215,8 +215,8 @@ export const SupabaseConfigModal: React.FC<SupabaseConfigModalProps> = ({ isOpen
                 alignItems: 'center',
                 gap: '5px',
                 fontSize: '0.75rem',
-                color: 'var(--accent-amber-light)',
-                background: 'rgba(245, 158, 11, 0.1)',
+                color: '#ffffff',
+                background: 'rgba(255, 255, 255, 0.1)',
                 padding: '4px 10px',
                 borderRadius: 'var(--radius-sm)',
               }}
@@ -226,7 +226,7 @@ export const SupabaseConfigModal: React.FC<SupabaseConfigModalProps> = ({ isOpen
             </button>
           </div>
           <p style={{ fontSize: '0.78rem', color: 'var(--text-muted)', lineHeight: 1.5 }}>
-            The complete PostgreSQL migration script with all 7 tables and security rules is generated at <code style={{ color: 'var(--accent-amber-light)' }}>/supabase/schema.sql</code>.
+            The complete PostgreSQL migration script with all 7 tables and security rules is generated at <code style={{ color: '#ffffff' }}>/supabase/schema.sql</code>.
           </p>
         </div>
       </div>

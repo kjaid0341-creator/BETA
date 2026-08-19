@@ -108,18 +108,18 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
             right: '12px',
             background: 'rgba(10, 8, 6, 0.85)',
             backdropFilter: 'blur(8px)',
-            border: '1px solid rgba(255, 255, 255, 0.1)',
+            border: '1px solid rgba(255, 255, 255, 0.15)',
             borderRadius: 'var(--radius-full)',
             padding: '3px 8px',
             display: 'flex',
             alignItems: 'center',
             gap: '4px',
             fontSize: '0.75rem',
-            color: 'var(--accent-amber-light)',
+            color: '#ffffff',
             fontWeight: 700,
           }}
         >
-          <Star size={12} fill="var(--accent-amber-light)" stroke="none" />
+          <Star size={12} fill="#ffffff" stroke="none" />
           <span>{product.rating}</span>
         </div>
 
@@ -136,8 +136,8 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
           }}
         >
           {product.roast_level && product.roast_level !== 'N/A' && (
-            <span className="badge-tag" style={{ background: 'rgba(0,0,0,0.7)', borderColor: 'rgba(245, 158, 11, 0.3)' }}>
-              <Flame size={11} color="var(--accent-amber)" style={{ marginRight: '4px' }} />
+            <span className="badge-tag" style={{ background: 'rgba(0,0,0,0.7)', borderColor: 'rgba(255, 255, 255, 0.25)' }}>
+              <Flame size={11} color="#ffffff" style={{ marginRight: '4px' }} />
               {product.roast_level} Roast
             </span>
           )}
@@ -189,9 +189,9 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
                     fontSize: '0.7rem',
                     padding: '2px 7px',
                     borderRadius: '4px',
-                    background: 'rgba(245, 158, 11, 0.08)',
-                    color: 'var(--accent-cream)',
-                    border: '1px solid rgba(245, 158, 11, 0.2)',
+                    background: 'rgba(255, 255, 255, 0.08)',
+                    color: '#fdfbf7',
+                    border: '1px solid rgba(255, 255, 255, 0.18)',
                   }}
                 >
                   {note}
@@ -213,7 +213,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         >
           <div>
             <span style={{ fontSize: '0.75rem', color: 'var(--text-muted)', display: 'block' }}>Starting from</span>
-            <span style={{ fontSize: '1.25rem', fontWeight: 800, color: 'var(--accent-amber-light)', fontFamily: 'var(--font-serif)' }}>
+            <span style={{ fontSize: '1.25rem', fontWeight: 800, color: '#ffffff', fontFamily: 'var(--font-serif)' }}>
               ${product.price.toFixed(2)}
             </span>
           </div>
@@ -231,11 +231,11 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                border: '1px solid var(--border-amber)',
+                border: '1px solid rgba(255, 255, 255, 0.2)',
                 transition: 'var(--transition-fast)',
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.background = 'var(--accent-amber)';
+                e.currentTarget.style.background = '#ffffff';
                 e.currentTarget.style.color = '#0c0a09';
               }}
               onMouseLeave={(e) => {
@@ -254,11 +254,11 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
                 gap: '5px',
                 padding: '8px 14px',
                 borderRadius: 'var(--radius-full)',
-                background: 'linear-gradient(135deg, #f59e0b 0%, #d97706 100%)',
+                background: 'linear-gradient(135deg, #ffffff 0%, #ece5db 100%)',
                 color: '#0c0a09',
                 fontSize: '0.82rem',
                 fontWeight: 700,
-                boxShadow: '0 2px 8px rgba(245, 158, 11, 0.3)',
+                boxShadow: '0 2px 8px rgba(255, 255, 255, 0.15)',
               }}
             >
               <Sliders size={13} />

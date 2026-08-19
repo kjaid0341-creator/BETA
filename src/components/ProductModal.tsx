@@ -217,9 +217,9 @@ export const ProductModal: React.FC = () => {
                         padding: '12px',
                         borderRadius: 'var(--radius-md)',
                         textAlign: 'center',
-                        background: size === s.id ? 'rgba(245, 158, 11, 0.18)' : 'rgba(255, 255, 255, 0.04)',
-                        border: `1.5px solid ${size === s.id ? 'var(--accent-amber)' : 'var(--border-subtle)'}`,
-                        color: size === s.id ? 'var(--accent-amber-light)' : 'var(--text-secondary)',
+                        background: size === s.id ? 'rgba(255, 255, 255, 0.15)' : 'rgba(255, 255, 255, 0.04)',
+                        border: `1.5px solid ${size === s.id ? '#ffffff' : 'var(--border-subtle)'}`,
+                        color: size === s.id ? '#ffffff' : 'var(--text-secondary)',
                       }}
                     >
                       <div style={{ fontWeight: 700, fontSize: '0.9rem' }}>{s.label}</div>
@@ -241,9 +241,9 @@ export const ProductModal: React.FC = () => {
                         padding: '12px',
                         borderRadius: 'var(--radius-md)',
                         textAlign: 'center',
-                        background: size === s.id ? 'rgba(245, 158, 11, 0.18)' : 'rgba(255, 255, 255, 0.04)',
-                        border: `1.5px solid ${size === s.id ? 'var(--accent-amber)' : 'var(--border-subtle)'}`,
-                        color: size === s.id ? 'var(--accent-amber-light)' : 'var(--text-secondary)',
+                        background: size === s.id ? 'rgba(255, 255, 255, 0.15)' : 'rgba(255, 255, 255, 0.04)',
+                        border: `1.5px solid ${size === s.id ? '#ffffff' : 'var(--border-subtle)'}`,
+                        color: size === s.id ? '#ffffff' : 'var(--text-secondary)',
                       }}
                     >
                       <div style={{ fontWeight: 700, fontSize: '0.9rem' }}>{s.label}</div>
@@ -273,9 +273,9 @@ export const ProductModal: React.FC = () => {
                       alignItems: 'center',
                       justifyContent: 'center',
                       gap: '8px',
-                      background: temperature === temp ? 'rgba(245, 158, 11, 0.18)' : 'rgba(255, 255, 255, 0.04)',
-                      border: `1.5px solid ${temperature === temp ? 'var(--accent-amber)' : 'var(--border-subtle)'}`,
-                      color: temperature === temp ? 'var(--accent-amber-light)' : 'var(--text-secondary)',
+                      background: temperature === temp ? 'rgba(255, 255, 255, 0.15)' : 'rgba(255, 255, 255, 0.04)',
+                      border: `1.5px solid ${temperature === temp ? '#ffffff' : 'var(--border-subtle)'}`,
+                      color: temperature === temp ? '#ffffff' : 'var(--text-secondary)',
                       fontWeight: 700,
                     }}
                   >
@@ -305,9 +305,9 @@ export const ProductModal: React.FC = () => {
                     style={{
                       padding: '10px',
                       borderRadius: 'var(--radius-sm)',
-                      background: milkChoice === milk.name ? 'rgba(245, 158, 11, 0.18)' : 'rgba(255, 255, 255, 0.04)',
-                      border: `1.5px solid ${milkChoice === milk.name ? 'var(--accent-amber)' : 'var(--border-subtle)'}`,
-                      color: milkChoice === milk.name ? 'var(--accent-amber-light)' : 'var(--text-secondary)',
+                      background: milkChoice === milk.name ? 'rgba(255, 255, 255, 0.15)' : 'rgba(255, 255, 255, 0.04)',
+                      border: `1.5px solid ${milkChoice === milk.name ? '#ffffff' : 'var(--border-subtle)'}`,
+                      color: milkChoice === milk.name ? '#ffffff' : 'var(--text-secondary)',
                       textAlign: 'left',
                     }}
                   >
@@ -345,7 +345,7 @@ export const ProductModal: React.FC = () => {
                   >
                     <Minus size={16} />
                   </button>
-                  <span style={{ fontWeight: 700, fontSize: '0.9rem', color: 'var(--accent-amber-light)' }}>
+                  <span style={{ fontWeight: 700, fontSize: '0.9rem', color: '#ffffff' }}>
                     {extraShots === 0 ? 'None' : `+${extraShots} Shot ($${(extraShots * 1).toFixed(2)})`}
                   </span>
                   <button
@@ -405,9 +405,9 @@ export const ProductModal: React.FC = () => {
                     style={{
                       padding: '10px 14px',
                       borderRadius: 'var(--radius-sm)',
-                      background: grindType === g ? 'rgba(245, 158, 11, 0.18)' : 'rgba(255, 255, 255, 0.04)',
-                      border: `1.5px solid ${grindType === g ? 'var(--accent-amber)' : 'var(--border-subtle)'}`,
-                      color: grindType === g ? 'var(--accent-amber-light)' : 'var(--text-secondary)',
+                      background: grindType === g ? 'rgba(255, 255, 255, 0.15)' : 'rgba(255, 255, 255, 0.04)',
+                      border: `1.5px solid ${grindType === g ? '#ffffff' : 'var(--border-subtle)'}`,
+                      color: grindType === g ? '#ffffff' : 'var(--text-secondary)',
                       fontSize: '0.82rem',
                       fontWeight: 600,
                       textAlign: 'left',

@@ -56,8 +56,8 @@ export const Footer: React.FC = () => {
         >
           <div style={{ maxWidth: '480px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
-              <Flame size={18} color="var(--accent-amber)" />
-              <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--accent-amber-light)', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
+              <Flame size={18} color="#ffffff" />
+              <span style={{ fontSize: '0.8rem', fontWeight: 700, color: '#ffffff', textTransform: 'uppercase', letterSpacing: '0.08em' }}>
                 The Roaster’s Dispatch
               </span>
             </div>
@@ -140,7 +140,7 @@ export const Footer: React.FC = () => {
                   width: '36px',
                   height: '36px',
                   borderRadius: '10px',
-                  background: 'linear-gradient(135deg, #f59e0b 0%, #b45309 100%)',
+                  background: 'linear-gradient(135deg, #ffffff 0%, #dcd6cd 100%)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -150,20 +150,20 @@ export const Footer: React.FC = () => {
                 <Flame size={20} />
               </div>
               <span style={{ fontFamily: 'var(--font-serif)', fontSize: '1.25rem', fontWeight: 700, color: '#fff' }}>
-                EMBER <span style={{ color: 'var(--accent-amber)' }}>&</span> BEAN
+                EMBER <span style={{ color: '#ffffff' }}>&</span> BEAN
               </span>
             </div>
             <p style={{ color: 'var(--text-muted)', fontSize: '0.85rem', lineHeight: 1.6, marginBottom: '20px' }}>
               Dedicated to the alchemy of small-batch roasting and precision brewing. Single-origin specialty coffee sourced directly with integrity.
             </p>
             <div style={{ display: 'flex', gap: '12px', color: 'var(--text-secondary)' }}>
-              <a href="#" style={{ padding: '8px', background: 'rgba(255,255,255,0.05)', borderRadius: '50%', color: 'var(--accent-amber-light)' }}>
+              <a href="#" style={{ padding: '8px', background: 'rgba(255,255,255,0.05)', borderRadius: '50%', color: '#ffffff' }}>
                 <Globe size={18} />
               </a>
-              <a href="#" style={{ padding: '8px', background: 'rgba(255,255,255,0.05)', borderRadius: '50%', color: 'var(--accent-amber-light)' }}>
+              <a href="#" style={{ padding: '8px', background: 'rgba(255,255,255,0.05)', borderRadius: '50%', color: '#ffffff' }}>
                 <Share2 size={18} />
               </a>
-              <a href="#" style={{ padding: '8px', background: 'rgba(255,255,255,0.05)', borderRadius: '50%', color: 'var(--accent-amber-light)' }}>
+              <a href="#" style={{ padding: '8px', background: 'rgba(255,255,255,0.05)', borderRadius: '50%', color: '#ffffff' }}>
                 <Compass size={18} />
               </a>
             </div>
@@ -200,7 +200,7 @@ export const Footer: React.FC = () => {
               </div>
               <div style={{ display: 'flex', justifyContent: 'space-between' }}>
                 <span>Live Roasting Sessions:</span>
-                <span style={{ color: 'var(--accent-amber-light)', fontWeight: 600 }}>Tues & Thurs 10 AM</span>
+                <span style={{ color: '#ffffff', fontWeight: 600 }}>Tues & Thurs 10 AM</span>
               </div>
             </div>
           </div>
@@ -212,15 +212,15 @@ export const Footer: React.FC = () => {
             </h4>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', fontSize: '0.85rem', color: 'var(--text-secondary)' }}>
               <div style={{ display: 'flex', gap: '10px', alignItems: 'flex-start' }}>
-                <MapPin size={16} color="var(--accent-amber)" style={{ marginTop: '3px' }} />
+                <MapPin size={16} color="#ffffff" style={{ marginTop: '3px' }} />
                 <span>108 Artisan Alley, Historic Crafts District, SF</span>
               </div>
               <div style={{ display: 'flex', gap: '10px', alignItems: 'center' }}>
-                <Phone size={16} color="var(--accent-amber)" />
+                <Phone size={16} color="#ffffff" />
                 <span>(415) 555-ROAST</span>
               </div>
               <div style={{ display: 'flex', gap: '10px', alignItems: 'center' }}>
-                <Mail size={16} color="var(--accent-amber)" />
+                <Mail size={16} color="#ffffff" />
                 <span>hello@emberandbeancoffee.com</span>
               </div>
             </div>
